@@ -1,4 +1,4 @@
-# STM32 LiDAR Obstacle Avoidance Robot
+# Line Following Robot
 
 This project implements a differential-drive robot using an STM32 microcontroller and a UART-based LiDAR sensor for real-time obstacle detection and navigation.
 
